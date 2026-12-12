@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "canopy-timber-pavilion",
+  "domain": "made_world",
+  "work_packet": "POIESIS-PAVILION-V2",
+  "entity_iri": "https://qualia.poiesis.org/entities/canopy-timber-pavilion",
+  "entry_source": "source/canopy-timber-pavilion.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
